@@ -36,7 +36,7 @@ I’m an AI Engineer and Full Stack Developer who builds intelligent, scalable w
 
 ### 💻 Tech Stack
 - **Frontend**: React, Next.js, React Native
-- **Backend**: Express.js
+- **Backend**: Express.js,Java,Rust
 - **Cloud**: AWS (EC2, S3, Auto scaling, ECS,etc),Google cloud(Places nearby api,Google maps sdk)
 - **Languages**: JavaScript (MERN), Python, Java, C,Rust
 - **AI/ML**: TensorFlow, PyTorch, scikit-learn, Pandas, NumPy
