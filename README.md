@@ -1,6 +1,6 @@
 ## 👋 Hi there, I'm Charan Kosari
 
-I’m an AI Engineer and Full Stack Developer who builds intelligent, scalable web and mobile applications using the MERN stack and React Native. My AI expertise includes working with LLMs, Retrieval-Augmented Generation (RAG), NLP, and machine learning using Python, along with integrating AI models through APIs and custom pipelines. I specialize in building AI agents, automation systems, and production-ready intelligent applications that solve real-world problems.
+I’m an AI Engineer, Java Backend Developer, and Full Stack Developer who builds intelligent, scalable web and mobile applications using Java, the MERN stack, and React Native. My backend expertise includes developing robust REST APIs, scalable server-side architectures, and database-driven applications using Java and Node.js. My AI expertise includes working with Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), NLP, and machine learning using Python, along with integrating AI models through APIs and custom pipelines. I specialize in building AI agents, automation systems, and production-ready intelligent applications that solve real-world problems.
 
 
 ### 💼 Work Experience
